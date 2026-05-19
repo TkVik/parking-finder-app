@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvSettingsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preferences"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:paddingBottom="12dp" />
+
+        <!-- Preferred maximum price using SeekBar -->
+        <TextView
+            android:id="@+id/tvMaxPriceLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Max hourly price:"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvMaxPriceValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="$10"
+            android:paddingBottom="4dp" />
+
+        <!-- NEW GUI COMPONENT #2 -->
+        <SeekBar
+            android:id="@+id/seekBarMaxPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="50"
+            android:progress="10" />
+
+        <!-- Dark / light mode preference -->
+        <TextView
+            android:id="@+id/tvThemeLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Theme:"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp" />
+
+        <Switch
+            android:id="@+id/switchDarkMode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dark mode" />
+
+        <!-- Preferred area text; Nishkam & Vikrant can persist this -->
+        <TextView
+            android:id="@+id/tvPreferredAreaLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preferred area:"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etPreferredArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. College Park, Downtown Bethesda" />
+
+    </LinearLayout>
+
+</ScrollView>

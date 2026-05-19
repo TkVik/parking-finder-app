@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "470078307412",
+    "project_id": "cmsc436-final-project-63e38",
+    "storage_bucket": "cmsc436-final-project-63e38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470078307412:android:896553d0dbed540c2501c1",
+        "android_client_info": {
+          "package_name": "com.example.parking_finder_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNFgaHAHHZHMNK9puVkgFXC8F4Jr57yBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
